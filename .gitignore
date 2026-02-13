@@ -1,34 +1,84 @@
-# Gradle files
-.gradle/
-build/
-
-# Local configuration file (sdk path, etc)
-local.properties
-
-# Log/OS Files
-*.log
-
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
-*.apk
-output-metadata.json
-
-# IntelliJ
-*.iml
-.idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
-
-# Keystore files
-*.jks
-*.keystore
-
-# Google Services (e.g. APIs or Firebase)
-google-services.json
-
-# Android Profiling
-*.hprof
+<!DOCTYPE html><html lang="en">  <head>  
+  <meta charset="UTF-8">  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  <title>Himal's Website</title>  
+  <style>  
+    body {  
+      margin: 0;  
+      font-family: Arial, sans-serif;  
+      background: #f4f6f9;  
+      color: #333;  
+    }  
+    header {  
+      background: #222;  
+      color: white;  
+      padding: 20px;  
+      text-align: center;  
+    }  
+    nav {  
+      background: #444;  
+      padding: 10px;  
+      text-align: center;  
+    }  
+    nav a {  
+      color: white;  
+      margin: 0 15px;  
+      text-decoration: none;  
+      font-weight: bold;  
+    }  
+    nav a:hover {  
+      color: #00adb5;  
+    }  
+    section {  
+      padding: 40px 20px;  
+      max-width: 900px;  
+      margin: auto;  
+      background: white;  
+      margin-top: 20px;  
+      border-radius: 10px;  
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);  
+    }  
+    footer {  
+      text-align: center;  
+      padding: 20px;  
+      margin-top: 20px;  
+      background: #222;  
+      color: white;  
+    }  
+    .btn {  
+      display: inline-block;  
+      padding: 10px 20px;  
+      background: #00adb5;  
+      color: white;  
+      border-radius: 5px;  
+      text-decoration: none;  
+      margin-top: 10px;  
+    }  
+  </style>  
+</head>  
+<body><header>  
+  <h1>Welcome to Himal's Website</h1>  
+  <p>Filmmaker | Creator | Learning Every Day</p>  
+</header><nav>  
+  <a href="#about">About</a>  
+  <a href="#services">Services</a>  
+  <a href="#contact">Contact</a>  
+</nav><section id="about">  
+  <h2>About Me</h2>  
+  <p>Hello! My name is Himal. I am passionate about filmmaking, camera work, and creative projects. I enjoy learning new skills and exploring new technology.</p>  
+</section><section id="services">  
+  <h2>What I Do</h2>  
+  <ul>  
+    <li>Video Shooting</li>  
+    <li>Follow Focus Setup</li>  
+    <li>Basic Editing</li>  
+    <li>Creative Projects</li>  
+  </ul>  
+</section><section id="contact">  
+  <h2>Contact Me</h2>  
+  <p>If you want to work with me, feel free to contact.</p>  
+  <a class="btn" href="mailto:your@email.com">Email Me</a>  
+</section><footer>  
+  <p>© 2026 Himal. All rights reserved.</p>  
+</footer></body>  
+</html>
